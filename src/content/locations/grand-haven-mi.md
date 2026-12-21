@@ -15,7 +15,7 @@ faqs:
   - question: "How do you handle lake humidity in a Grand Haven bathroom?"
     answer: "We waterproof behind the tile, use moisture-tolerant materials and make sure the room is vented, so the new bathroom lasts."
   - question: "Do you work in Grand Haven?"
-    answer: "Yes. Cruz Construction & Landscaping LLC is based in Holland, about 25 minutes north of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
+    answer: "Yes. Cruz Construction & Restoration is based in Holland, about 25 minutes north of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
   - question: "What remodeling services do you offer in Grand Haven?"
     answer: "Kitchen remodeling, bathroom remodeling and basement finishing, plus insulation, drywall, painting, tile and LVP flooring, custom tile showers, backsplashes, carpentry and trim, door replacement, cabinet installation and drop ceilings."
   - question: "What are your working hours?"
@@ -24,7 +24,7 @@ faqs:
     answer: "Call 616-344-5421, email cruz@cruzconstructionlandscapingllc.com, or send the estimate form on this website."
 ---
 
-Cruz Construction & Landscaping LLC is a Michigan-licensed builder based in Holland, about 25 minutes north of Holland, and we take on remodeling projects in Grand Haven, MI. Our own crew does the work, and we explain each step as it happens.
+Cruz Construction & Restoration is a Michigan-licensed builder based in Holland, about 25 minutes north of Holland, and we take on remodeling projects in Grand Haven, MI. Our own crew does the work, and we explain each step as it happens.
 
 Grand Haven homeowners hire us for [bathroom remodeling](/services/bathroom-remodeling/), [custom tile showers](/services/custom-tile-showers/), [basement finishing](/services/basement-finishing/) and [kitchen remodeling](/services/kitchen-remodeling/), plus [insulation](/services/insulation/) and [tile and LVP flooring](/services/tile-lvp-flooring/).
 

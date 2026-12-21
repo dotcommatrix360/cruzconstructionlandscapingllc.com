@@ -15,7 +15,7 @@ faqs:
   - question: "Why a drop ceiling in a Hudsonville basement?"
     answer: "A drop ceiling keeps pipes, wiring and ductwork reachable for future repairs while still giving the room a finished look."
   - question: "Do you work in Hudsonville?"
-    answer: "Yes. Cruz Construction & Landscaping LLC is based in Holland, about 25 minutes east of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
+    answer: "Yes. Cruz Construction & Restoration is based in Holland, about 25 minutes east of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
   - question: "What remodeling services do you offer in Hudsonville?"
     answer: "Kitchen remodeling, bathroom remodeling and basement finishing, plus insulation, drywall, painting, tile and LVP flooring, custom tile showers, backsplashes, carpentry and trim, door replacement, cabinet installation and drop ceilings."
   - question: "What are your working hours?"
@@ -24,7 +24,7 @@ faqs:
     answer: "Call 616-344-5421, email cruz@cruzconstructionlandscapingllc.com, or send the estimate form on this website."
 ---
 
-Cruz Construction & Landscaping LLC is a Michigan-licensed builder based in Holland, about 25 minutes east of Holland, and we take on remodeling projects in Hudsonville, MI. Our own crew does the work, and we explain each step as it happens.
+Cruz Construction & Restoration is a Michigan-licensed builder based in Holland, about 25 minutes east of Holland, and we take on remodeling projects in Hudsonville, MI. Our own crew does the work, and we explain each step as it happens.
 
 Hudsonville homeowners hire us for [basement finishing](/services/basement-finishing/), [insulation](/services/insulation/), [drop ceilings](/services/drop-ceilings/) and [tile and LVP flooring](/services/tile-lvp-flooring/), as well as [kitchen](/services/kitchen-remodeling/) and [bathroom remodeling](/services/bathroom-remodeling/).
 

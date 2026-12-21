@@ -46,7 +46,7 @@ faqs:
     takeaway: "Not sure we come to you? Call and ask."
 ---
 
-A kitchen remodel touches almost every trade in the house. Cruz Construction & Landscaping does that work itself, so homeowners in Holland and West Michigan deal with one crew instead of juggling several contractors.
+A kitchen remodel touches almost every trade in the house. Cruz Construction & Restoration does that work itself, so homeowners in Holland and West Michigan deal with one crew instead of juggling several contractors.
 
 ## Kitchen remodeling services in Holland, MI
 

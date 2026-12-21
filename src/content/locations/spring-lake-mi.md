@@ -15,7 +15,7 @@ faqs:
   - question: "Can you work while we live in our Spring Lake home?"
     answer: "Yes. We plan the work room by room and clean up each day, so you can stay in the house during most projects."
   - question: "Do you work in Spring Lake?"
-    answer: "Yes. Cruz Construction & Landscaping LLC is based in Holland, about 25 minutes north of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
+    answer: "Yes. Cruz Construction & Restoration is based in Holland, about 25 minutes north of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
   - question: "What remodeling services do you offer in Spring Lake?"
     answer: "Kitchen remodeling, bathroom remodeling and basement finishing, plus insulation, drywall, painting, tile and LVP flooring, custom tile showers, backsplashes, carpentry and trim, door replacement, cabinet installation and drop ceilings."
   - question: "What are your working hours?"
@@ -24,7 +24,7 @@ faqs:
     answer: "Call 616-344-5421, email cruz@cruzconstructionlandscapingllc.com, or send the estimate form on this website."
 ---
 
-Cruz Construction & Landscaping LLC is a Michigan-licensed builder based in Holland, about 25 minutes north of Holland, and we take on remodeling projects in Spring Lake, MI. Our own crew does the work, and we explain each step as it happens.
+Cruz Construction & Restoration is a Michigan-licensed builder based in Holland, about 25 minutes north of Holland, and we take on remodeling projects in Spring Lake, MI. Our own crew does the work, and we explain each step as it happens.
 
 Spring Lake homeowners hire us for [bathroom remodeling](/services/bathroom-remodeling/), [custom tile showers](/services/custom-tile-showers/), [kitchen remodeling](/services/kitchen-remodeling/) and [kitchen backsplashes](/services/kitchen-backsplash/), plus [carpentry and trim](/services/carpentry-trim/) and [painting](/services/painting/).
 

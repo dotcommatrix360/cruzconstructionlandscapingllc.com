@@ -22,7 +22,7 @@ faqs:
     answer: "Yes. Insulating the walls is the first step when we finish a basement in Holland or West Michigan."
 ---
 
-Insulation is one of the most important parts of a room, and one of the few you never see once the job is done. Cruz Construction & Landscaping installs insulation for homeowners in Holland, MI and West Michigan, mostly as part of a basement or remodel.
+Insulation is one of the most important parts of a room, and one of the few you never see once the job is done. Cruz Construction & Restoration installs insulation for homeowners in Holland, MI and West Michigan, mostly as part of a basement or remodel.
 
 ## Insulation installation in Holland, MI
 

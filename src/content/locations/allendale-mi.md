@@ -15,7 +15,7 @@ faqs:
   - question: "Do you do rental turnovers in Allendale?"
     answer: "Yes. We handle LVP flooring, drywall repair and paint between tenants, with durable materials that hold up to student rentals."
   - question: "Do you work in Allendale?"
-    answer: "Yes. Cruz Construction & Landscaping LLC is based in Holland, about 30 minutes northeast of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
+    answer: "Yes. Cruz Construction & Restoration is based in Holland, about 30 minutes northeast of Holland, and works across West Michigan. We hold Michigan Residential Builder License #262500681."
   - question: "What remodeling services do you offer in Allendale?"
     answer: "Kitchen remodeling, bathroom remodeling and basement finishing, plus insulation, drywall, painting, tile and LVP flooring, custom tile showers, backsplashes, carpentry and trim, door replacement, cabinet installation and drop ceilings."
   - question: "What are your working hours?"
@@ -24,7 +24,7 @@ faqs:
     answer: "Call 616-344-5421, email cruz@cruzconstructionlandscapingllc.com, or send the estimate form on this website."
 ---
 
-Cruz Construction & Landscaping LLC is a Michigan-licensed builder based in Holland, about 30 minutes northeast of Holland, and we take on remodeling projects in Allendale, MI. Our own crew does the work, and we explain each step as it happens.
+Cruz Construction & Restoration is a Michigan-licensed builder based in Holland, about 30 minutes northeast of Holland, and we take on remodeling projects in Allendale, MI. Our own crew does the work, and we explain each step as it happens.
 
 Allendale homeowners and landlords hire us for [tile and LVP flooring](/services/tile-lvp-flooring/), [drywall](/services/drywall/), [painting](/services/painting/) and [basement finishing](/services/basement-finishing/), plus [bathroom](/services/bathroom-remodeling/) and [kitchen remodeling](/services/kitchen-remodeling/).
 
