@@ -26,7 +26,7 @@ Use the `local-business-website-builder` skill for all work in this repo. Agency
    Claude never runs it, and never changes DNS, domains, hosting panels or production settings, without the owner's explicit approval in the conversation.
 
 ## Hosting
-- Production host: Cloudflare Pages, same project as staging (`cruzconstructionlandscapingllc`) → https://cruzconstructionlandscapingllc.com (bare domain primary; www 301 → bare). Owner approved go-live and DNS change 2026-11-02. **Every push to `main` now deploys live.** Previous DNS: apex A 54.149.79.189 and 34.216.117.25 (old site), no www.
+- Production host: Cloudflare Pages, same project as staging (`cruzconstructionlandscapingllc`) → https://cruzconstructionrestoration.com since 2026-12-22 (bare primary; www, cruzconstructionlandscapingllc.com and its www 301 → new bare domain via Cloudflare redirect rules; old zone kept for email cruz@cruzconstructionlandscapingllc.com). Before 2026-12-22 the primary was cruzconstructionlandscapingllc.com. Owner approved go-live and DNS change 2026-11-02. **Every push to `main` now deploys live.** Previous DNS: apex A 54.149.79.189 and 34.216.117.25 (old site), no www.
 - Staging: Cloudflare Pages project `cruzconstructionlandscapingllc` → https://cruzconstructionlandscapingllc.pages.dev (GitHub `main`, `npm run build` → `dist`)
 - GitHub environment `production` with required reviewer: TODO (yes/no)
 

@@ -1,7 +1,7 @@
 {
   "$comment": "Single source of truth for this client's facts and hosting. Fill ONLY with real, client-confirmed values; empty strings are omitted from schema and pages. TODO: values fail validate.mjs on purpose. See .claude/skills/local-business-website-builder/references/architecture.md",
   "site": {
-    "url": "https://cruzconstructionlandscapingllc.com",
+    "url": "https://cruzconstructionrestoration.com",
     "name": "Cruz Construction & Restoration",
     "language": "en",
     "locale": "en_US",
@@ -156,10 +156,10 @@
     }
   ],
   "deploy": {
-    "$comment": "production: Cloudflare Pages project cruzconstructionlandscapingllc serves cruzconstructionlandscapingllc.com (www 301s to it); every push to main deploys live. pages.dev hosts stay noindexed via public/_headers. Owner approved go-live 2026-11-02.",
+    "$comment": "production: Cloudflare Pages project cruzconstructionlandscapingllc serves cruzconstructionrestoration.com since 2026-12-22 (www and the old cruzconstructionlandscapingllc.com 301 to it via Cloudflare redirect rules; email stays on the old domain); every push to main deploys live. pages.dev hosts stay noindexed via public/_headers. Owner approved go-live 2026-11-02.",
     "production": {
       "host": "cloudflare-pages",
-      "domain": "cruzconstructionlandscapingllc.com"
+      "domain": "cruzconstructionrestoration.com"
     },
     "staging": {
       "provider": "cloudflare-pages",
