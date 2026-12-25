@@ -4,7 +4,7 @@ import Email from '../components/Email.astro';
 import { business, site } from '../lib/site';
 const name = business.legalName || business.name;
 ---
-<LegalLayout title="Terms of Service" url="/terms-of-service/" updated="November 6, 2026" description="The terms that apply when you use the Cruz Construction & Landscaping LLC website, including estimates, text messages, content and limits of liability.">
+<LegalLayout title="Terms of Service" url="/terms-of-service/" updated="December 25, 2026" description="The terms that apply when you use the Cruz Construction & Landscaping LLC website, including estimates, text messages, content and limits of liability.">
   <p>These Terms of Service govern your use of {site.url.replace('https://', '')} (the "Site"), operated by {name} ("we", "us"). By using the Site you agree to these terms.</p>
 
   <h2>Information on the Site</h2>
@@ -23,7 +23,9 @@ const name = business.legalName || business.name;
   <p>The Site's content, including text, logo and design, belongs to {name} or its licensors and may not be copied or reused without permission.</p>
 
   <h2 id="text-messages">Text messaging terms</h2>
-  <p><strong>Program:</strong> {name} text messages. When you give us your phone number in the website chat and check the consent box, you agree to receive text messages from {name} at that number about your request, estimates, scheduling and project updates, and promotional offers. Some messages may be sent using automated technology.</p>
+  <p><strong>Project texts:</strong> when you give us your phone number in the estimate form or the website chat and check the project text box, you agree to receive text messages from {name} at that number about your request, estimates, scheduling and project updates.</p>
+  <p><strong>Marketing texts:</strong> when you check the separate marketing text box on the estimate form, you agree to receive specials and offers from {name} by text. This box is optional, and you can agree to project texts without it.</p>
+  <p>Some messages may be sent using automated technology.</p>
   <ul>
     <li><strong>Consent is optional:</strong> it is not a condition of any purchase.</li>
     <li><strong>Message frequency varies</strong> depending on your request and project.</li>

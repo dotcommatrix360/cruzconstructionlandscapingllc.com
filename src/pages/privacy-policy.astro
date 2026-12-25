@@ -4,14 +4,14 @@ import Email from '../components/Email.astro';
 import { business, site } from '../lib/site';
 const name = business.legalName || business.name;
 ---
-<LegalLayout title="Privacy Policy" url="/privacy-policy/" updated="November 19, 2026" description="How Cruz Construction & Landscaping LLC collects, uses and protects the information you share through this website, the chat and text messages.">
+<LegalLayout title="Privacy Policy" url="/privacy-policy/" updated="December 25, 2026" description="How Cruz Construction & Landscaping LLC collects, uses and protects the information you share through this website, the chat and text messages.">
   <p>This Privacy Policy explains how {name} ("we", "us") handles information collected through {site.url.replace('https://', '')} (the "Site"). By using the Site you agree to this policy.</p>
 
   <h2>Information we collect</h2>
   <p>We only collect information you choose to give us:</p>
   <ul>
-    <li><strong>Estimate form:</strong> the details you enter, such as your name, phone number and your message about your project, received through our customer messaging platform so we can contact you about your estimate. You receive text messages only if you check the form's SMS consent box.</li>
-    <li><strong>Website chat:</strong> your name, phone number, your message about your project and, if you check the consent box, your consent to receive text messages.</li>
+    <li><strong>Estimate form:</strong> the details you enter, such as your name, phone number and your message about your project, received through our customer messaging platform so we can contact you about your estimate. The form has two separate, optional SMS consent boxes: one for texts about your estimate and project, and one for specials and offers. You receive each kind of text only if you check its box.</li>
+    <li><strong>Website chat:</strong> your name, phone number, your message about your project and, if you check the consent box, your consent to receive text messages about your estimate and project.</li>
     <li><strong>Feedback page:</strong> your name, email address and the feedback you choose to send.</li>
     <li><strong>Email and phone:</strong> anything you include when you email or call us.</li>
   </ul>
@@ -33,7 +33,9 @@ const name = business.legalName || business.name;
   <p>The Site does not currently use advertising or analytics cookies. The website chat, provided by LeadConnector, may store small files in your browser so the conversation keeps working while you move between pages. If we add analytics tools in the future, we will update this policy.</p>
 
   <h2>Text messages</h2>
-  <p>If you give us your phone number in the website chat and check the consent box, you agree to receive text messages from {name} about your request, estimates, scheduling and project updates, and promotional offers. Consent is not a condition of any purchase. Message frequency varies. Message and data rates may apply.</p>
+  <p><strong>Project texts:</strong> if you give us your phone number in the estimate form or the website chat and check the project text box, you agree to receive text messages from {name} about your request, estimates, scheduling and project updates.</p>
+  <p><strong>Marketing texts:</strong> we send specials and offers by text only if you check the separate marketing text box on the estimate form. You can agree to project texts without agreeing to marketing texts.</p>
+  <p>Consent is not a condition of any purchase. Message frequency varies. Message and data rates may apply.</p>
   <p>Reply <strong>STOP</strong> at any time to stop receiving text messages, and <strong>HELP</strong> for help. You can also contact us using the details below. See our <a href="/terms-of-service/#text-messages">Terms of Service</a> for the full text messaging terms.</p>
 
   <h2>How long we keep information</h2>
